@@ -4,6 +4,10 @@ IPTS for ChromeOS is now refactored. This repo is for supporting IPTS in chromeo
 
 * BUILD
 
+** Get source code
+
+git clone -b ipts-chromeos-4.4 https://github.com/ipts-linux-org/ipts-chrome.git
+
 enable IPTS feature by adding "CONFIG_INTEL_IPTS=m" in kernel configuration.
 For Chrome OS, You can do this by adding "CONFIG_INTEL_IPTS=m" in $TOP/chromeos/x86_64/common.config
 
