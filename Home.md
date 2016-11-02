@@ -1,6 +1,6 @@
 Welcome to the ipts-chrome wiki!
 
-IPTS for ChromeOS is now refactored. This repo is for supporting IPTS in chromeos-4.4(currently v4.4.21)
+IPTS(Intel Precise Touch & Stylus) for ChromeOS is now refactored. This repo is for supporting IPTS in chromeos-4.4(currently v4.4.21)
 
 * BUILD
 
